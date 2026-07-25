@@ -34,10 +34,7 @@ The dashboard enables users to explore sales performance across different region
 
 ## Dashboard
 
-![Sales Dashboard](images/dashboard.png)
-
-> Upload the dashboard image to an `images` folder in the repository and update the image path if necessary.
-
+![Sales Dashboard]("C:\Users\swati\OneDrive\Pictures\Screenshots\Screenshot 2026-07-25 154528.png")
 ---
 
 ## Dashboard Features
