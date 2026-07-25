@@ -1,18 +1,16 @@
 # Superstore Sales Performance Analysis
 
-A comprehensive sales performance analysis project developed using SQL, Power BI, and Python to analyze sales trends, profitability, customer segments, and product performance using the Superstore dataset.
+A comprehensive sales performance analysis project built using SQL, Power BI, and Python to analyze sales trends, profitability, customer segments, and product performance using the Superstore dataset.
 
 ---
 
-## Project Overview
+## Overview
 
-This project transforms raw sales data into meaningful business insights through data cleaning, SQL-based analysis, and an interactive Power BI dashboard.
-
-The dashboard enables users to explore sales performance across different regions, product categories, customer segments, shipping modes, and time periods to support data-driven business decisions.
+This project transforms raw sales data into actionable business insights through SQL analysis and an interactive Power BI dashboard. The dashboard enables users to monitor key performance indicators, analyze sales across multiple business dimensions, and identify trends to support data-driven decision-making.
 
 ---
 
-## Technologies Used
+## Tech Stack
 
 - SQL
 - Power BI
@@ -23,7 +21,8 @@ The dashboard enables users to explore sales performance across different region
 
 ## Repository Structure
 
-```
+```text
+├── DashBoardSS.png
 ├── README.md
 ├── Superstore_Orders_Data.xlsx
 ├── Superstore_Sales_Analysis.sql
@@ -34,7 +33,12 @@ The dashboard enables users to explore sales performance across different region
 
 ## Dashboard
 
-![Sales Dashboard]("C:\Users\swati\OneDrive\Pictures\Screenshots\Screenshot 2026-07-25 154528.png")
+The Power BI dashboard provides an interactive overview of sales performance across categories, regions, customer segments, shipping modes, and time periods.
+
+<p align="center">
+  <img src="DashBoardSS.png" alt="Superstore Sales Dashboard" width="100%">
+</p>
+
 ---
 
 ## Dashboard Features
@@ -52,44 +56,31 @@ The dashboard enables users to explore sales performance across different region
 
 ### Visualizations
 - Monthly Sales Trend
-- Monthly Sales and Quantity Trend
+- Monthly Sales and Quantity Analysis
 - Sales by Category
 - Category-wise Profit Distribution
 - Sales by Customer Segment
 - Sales by Shipping Mode
 - Quarterly Sales Distribution
 - Product-wise Sales Table
-- Sales vs. Profit Scatter Plot
+- Sales vs. Profit Analysis
 - Category Sales Treemap
-
----
-
-## Key Metrics
-
-| Metric | Value |
-|---------|--------|
-| Total Sales | 470.5K |
-| Total Profit | 61.6K |
-| Total Quantity | 7,979 |
-| Total Discount | 0.3K |
-| Total Orders | 2,102 |
 
 ---
 
 ## Key Insights
 
 - Technology generated the highest sales among all product categories.
-- The Consumer segment contributed the largest share of total sales.
+- The Consumer segment contributed the largest share of total revenue.
 - Standard Class was the most frequently used shipping mode.
-- Sales showed significant growth during the final quarter of the year.
-- A limited number of products accounted for a substantial portion of overall revenue.
-- Profitability varied considerably across product categories.
+- Sales peaked during the final quarter of the year.
+- A small number of products contributed significantly to overall sales.
 
 ---
 
 ## SQL Analysis
 
-SQL was used to perform:
+The SQL script performs:
 
 - Sales aggregation
 - Profit analysis
@@ -97,21 +88,20 @@ SQL was used to perform:
 - Monthly sales trend analysis
 - Regional sales analysis
 - Customer segment analysis
-- Product-level performance analysis
+- Product performance analysis
 
 ---
 
 ## Power BI Dashboard
 
-The dashboard provides:
+The dashboard includes:
 
-- Interactive filtering
-- Dynamic KPI tracking
+- Interactive slicers
+- Dynamic KPI cards
 - Trend analysis
-- Category comparison
-- Product performance analysis
-- Customer segment analysis
-- Business performance monitoring
+- Category and segment comparison
+- Product performance tracking
+- Business insights through interactive visualizations
 
 ---
 
@@ -127,43 +117,63 @@ The dashboard provides:
 
 ---
 
-## How to Use
+## Results
+
+| Metric | Value |
+|---------|------:|
+| Total Sales | 470.5K |
+| Total Profit | 61.6K |
+| Total Quantity | 7,979 |
+| Total Discount | 0.3K |
+| Total Orders | 2,102 |
+
+---
+
+## How to Run
 
 ### SQL
 
-1. Import the Superstore dataset into your SQL environment.
-2. Execute the queries provided in `Superstore_Sales_Analysis.sql`.
+1. Import the dataset into your SQL environment.
+2. Execute the queries in `Superstore_Sales_Analysis.sql`.
 
 ### Power BI
 
-1. Open `Superstore_Sales_Data_Analysis.pbix` in Power BI Desktop.
-2. Refresh the dataset if required.
-3. Explore the interactive dashboard using the available filters.
+1. Open `Superstore_Sales_Data_Analysis.pbix` using Microsoft Power BI Desktop.
+2. Refresh the data if required.
+3. Explore the interactive dashboard.
 
 ---
 
 ## Skills Demonstrated
 
+- SQL
+- Power BI
+- Python
 - Data Cleaning
-- SQL Querying
 - Data Analysis
 - Business Intelligence
 - Dashboard Development
 - Data Visualization
 - KPI Reporting
-- Trend Analysis
-- Business Insight Generation
+- Business Analytics
 
 ---
 
 ## Future Enhancements
 
 - Sales Forecasting
+- Customer Segmentation (RFM Analysis)
 - Customer Lifetime Value Analysis
-- RFM Customer Segmentation
 - Geographic Sales Analysis
-- Inventory Performance Analysis
-- Advanced DAX Measures
 - Profit Margin Analysis
+- Advanced DAX Measures
 
 ---
+
+## Author
+
+**Swati Anand**
+
+**GitHub:** https://github.com/SwatiAnand01
+
+**LinkedIn:** *Add your LinkedIn profile URL*
